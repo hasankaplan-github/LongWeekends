@@ -10,7 +10,7 @@
         "dependencies": {
           "Haskap.DddBase.Application.Contracts": "1.0.0",
           "Haskap.DddBase.Utilities": "1.0.0",
-          "MimeKit": "5.0.0",
+          "MimeKit": "5.2.0",
           "Modules.Email.Domain.Shared": "1.0.0",
           "Modules.Email.Domain.Shared.Reference": "1.0.0.0"
         },
@@ -78,40 +78,40 @@
           }
         }
       },
-      "MimeKit/5.0.0": {
+      "MimeKit/5.2.0": {
         "dependencies": {
-          "MimeKit.Core": "5.0.0",
-          "MimeKit.Cryptography": "5.0.0"
+          "MimeKit.Core": "5.2.0",
+          "MimeKit.Cryptography": "5.2.0"
         }
       },
-      "MimeKit.Core/5.0.0": {
+      "MimeKit.Core/5.2.0": {
         "runtime": {
           "lib/net10.0/MimeKit.Core.dll": {
-            "assemblyVersion": "5.0.0.0",
-            "fileVersion": "5.0.0.0",
+            "assemblyVersion": "5.2.0.0",
+            "fileVersion": "5.2.0.0",
             "localPath": "MimeKit.Core.dll"
           }
         }
       },
-      "MimeKit.Cryptography/5.0.0": {
+      "MimeKit.Cryptography/5.2.0": {
         "dependencies": {
           "BouncyCastle.Cryptography": "2.7.0",
-          "MimeKit.Core": "5.0.0",
-          "System.Security.Cryptography.Pkcs": "10.0.13"
+          "MimeKit.Core": "5.2.0",
+          "System.Security.Cryptography.Pkcs": "10.0.16"
         },
         "runtime": {
           "lib/net10.0/MimeKit.Cryptography.dll": {
-            "assemblyVersion": "5.0.0.0",
-            "fileVersion": "5.0.0.0",
+            "assemblyVersion": "5.2.0.0",
+            "fileVersion": "5.2.0.0",
             "localPath": "MimeKit.Cryptography.dll"
           }
         }
       },
-      "System.Security.Cryptography.Pkcs/10.0.13": {
+      "System.Security.Cryptography.Pkcs/10.0.16": {
         "runtime": {
           "lib/net10.0/System.Security.Cryptography.Pkcs.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.1326.50504",
+            "fileVersion": "10.0.1626.57010",
             "localPath": "System.Security.Cryptography.Pkcs.dll"
           }
         },
@@ -120,7 +120,7 @@
             "rid": "win",
             "assetType": "runtime",
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.1326.50504",
+            "fileVersion": "10.0.1626.57010",
             "localPath": "runtimes/win/lib/net10.0/System.Security.Cryptography.Pkcs.dll"
           }
         }
@@ -244,33 +244,33 @@
       "path": "microsoft.extensions.primitives/10.0.14",
       "hashPath": "microsoft.extensions.primitives.10.0.14.nupkg.sha512"
     },
-    "MimeKit/5.0.0": {
+    "MimeKit/5.2.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-QCtyzzs+0+8sEvEgzOYzCFvWgirNkDjBDiN8+Mjk2bvIzqR2XxUME2qyaRrlG14/s9G2n6+jjokA+MkPip6n1A==",
-      "path": "mimekit/5.0.0",
-      "hashPath": "mimekit.5.0.0.nupkg.sha512"
+      "sha512": "sha512-ZDsDFvVJn3Zolh8hx1c0Lk3ILhueVEhFVS1ce3a5iqVTwoglJDmwiGyI8XRGcX5BZu1NygqnXoORf6RWC7BfUw==",
+      "path": "mimekit/5.2.0",
+      "hashPath": "mimekit.5.2.0.nupkg.sha512"
     },
-    "MimeKit.Core/5.0.0": {
+    "MimeKit.Core/5.2.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-0RLaVyex/BjUGqiw9xtGwzyCMaBcsu33Rth61bDCeVeQaaQK7tjcy4TA+nHKTqwUdp4OGd+gnhuq2fuR+c20qA==",
-      "path": "mimekit.core/5.0.0",
-      "hashPath": "mimekit.core.5.0.0.nupkg.sha512"
+      "sha512": "sha512-70fuALKkNl9z/fpuRfIv7EkCsE27c649E0crdYlRiTBQiI5r/m55gDgoXMzi8XRO88s5D+6LOVsXoPkeODWvaQ==",
+      "path": "mimekit.core/5.2.0",
+      "hashPath": "mimekit.core.5.2.0.nupkg.sha512"
     },
-    "MimeKit.Cryptography/5.0.0": {
+    "MimeKit.Cryptography/5.2.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-tN4EhO/djS9GO+ccFJgHTJUixIZqemHEd7VMZNgUfY5DsBL2N9I7ej+nM+yV5OCyEFKMyHBi0onzhUP3C7EcqA==",
-      "path": "mimekit.cryptography/5.0.0",
-      "hashPath": "mimekit.cryptography.5.0.0.nupkg.sha512"
+      "sha512": "sha512-v9qljcqzZ+smIpAHgWIOif2dkJ3zpj4qEOkkUj3N9SOZ+6K5CDdw3o4E2E6YX9mLEtva2J1XqViNi4kNqVvDRQ==",
+      "path": "mimekit.cryptography/5.2.0",
+      "hashPath": "mimekit.cryptography.5.2.0.nupkg.sha512"
     },
-    "System.Security.Cryptography.Pkcs/10.0.13": {
+    "System.Security.Cryptography.Pkcs/10.0.16": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-a+EovgC1fBnwdlQ6cn3j4JFBfKqiFaFvoAhjisOoSvazLAcIznaBzPQP0oYnvccmeXfqUH1KebVZOxSeH6rMaw==",
-      "path": "system.security.cryptography.pkcs/10.0.13",
-      "hashPath": "system.security.cryptography.pkcs.10.0.13.nupkg.sha512"
+      "sha512": "sha512-gRnExUQuTqqhqKjmluyrH+oALicoAA+2wXWgT4zEIwOdLkNdcZwnUh4nEjyNh1HjhFEQLDwA2fCibQaNbMPKag==",
+      "path": "system.security.cryptography.pkcs/10.0.16",
+      "hashPath": "system.security.cryptography.pkcs.10.0.16.nupkg.sha512"
     },
     "Haskap.DddBase.Application.Contracts/1.0.0": {
       "type": "project",
